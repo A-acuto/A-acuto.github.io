@@ -7,27 +7,18 @@ redirect_from:
   - /about.html
 ---
 
-
-I am a data scientist and research associate in the group of Signal Processing in the Department of Electrical Engineering and electronics at University of Liverpool (UK).  
-I am involved in a many projects regarding:
-- multi-domain data and sensor fusion (tracking, Bayesian information fusion);
-- AI for decision making (e.g. Gaussian processes and Bayesian optimisation, Reinforcement Learning for cybersecurity);
-- Natural language processing (NLP);
-- Software development;
-
-I am an active contributor to [Stone Soup](https://github.com/dstl/Stone-Soup) development.
-
-
-## News section
-- <span style="color:#3366CC">August 2026 </span>: a new section in the site now includes talks and tutorials, like the [BoTorch tutorial](https://github.com/UoL-SignalProcessingGroup/Bay_opt_tutorial)!
-- <span style="color:#3366CC">July 2026 </span>: the paper ``Changing the Past to Improve the Future: Fixed-Lag Particle Filtering with NUTS Proposal in Stone Soup`` has been presented at IEEE Fusion 2026 and the code repository is live on [Github](https://github.com/UoL-SignalProcessingGroup/StoneSoupFLNUTS)!
-- <span style="color:#3366CC">March 2026</span>: the paper ``A Survey for Deep Reinforcement Learning Based Network Intrusion Detection`` have been published on ``Applied AI letters``!
-- <span style="color:#3366CC">August 2025</span>: The paper ``Accounting for the impact of real-world data and costs in autonomous cyber defence`` has won the best paper award at [IEEE CSR 2025](https://www.ieee-csr.org/awards/) :trophy:!
-<!-- <span style="color:#3366CC">May 2025</span>: ``Stone Soup goes NUTS`` paper has been accepted for presentation at IEEE Fusion 2025!-->
-<!-- <span style="color:#3366CC">April 2025</span>: Paper led by PhD student Adam Neal has been accepted to [IEEE CSR 2025](https://www.ieee-csr.org/)! -->
-<!-- Code repository for Fusion 2025 paper has gone live, [NUTS in Stone Soup](https://github.com/UoL-SignalProcessingGroup/StoneSoupNUTS).-->
+I'm a research associate at the University of Liverpool, working on Bayesian methods and machine learning for tracking, sensor fusion and AI for decision making. 
+I contribute to [Stone Soup](https://github.com/dstl/Stone-Soup), an open-source tracking framework, and my recent work won a best paper award at IEEE CSR 2025. 
+I hold a PhD in astrophysics.
 
 ## Featured Highlights
+
+  <div class="spotlight-card">
+    <span class="spotlight-tag">Paper Award :trophy:</span>
+    <h4>Accounting for the impact of real-world data and costs in autonomous cyber defence</h4>
+    <p>Best paper award at IEEE CSR </p>
+    <a href="/research/" class="spotlight-link">Read Summary →</a>
+  </div>
 
 <div class="spotlight-container">
   <div class="spotlight-card">
@@ -38,13 +29,6 @@ I am an active contributor to [Stone Soup](https://github.com/dstl/Stone-Soup) d
   </div>
 
   <div class="spotlight-card">
-    <span class="spotlight-tag">Paper Award :trophy:</span>
-    <h4>Accounting for the impact of real-world data and costs in autonomous cyber defence</h4>
-    <p>Best paper award at IEEE CSR </p>
-    <a href="/research/" class="spotlight-link">Read Summary →</a>
-  </div>
-
-  <div class="spotlight-card">
     <span class="spotlight-tag">Fixed Lag Development</span>
     <h4>Fixed Lag Filters in Stone Soup</h4>
     <p>NUTS and Fixed-Lag Nuts in Stone soup</p>
@@ -52,6 +36,17 @@ I am an active contributor to [Stone Soup](https://github.com/dstl/Stone-Soup) d
     <a href="https://github.com/UoL-SignalProcessingGroup/StoneSoupNUTS" class="spotlight-link">Github (2025)→</a>
   </div>
 </div>
+
+
+## News section
+- <span style="color:#3366CC">December 2026 </span>: Updates on the website include software development, mentoring, more structured layout!
+- <span style="color:#3366CC">July 2026 </span>: the paper ``Changing the Past to Improve the Future: Fixed-Lag Particle Filtering with NUTS Proposal in Stone Soup`` has been presented at IEEE Fusion 2026 and the code repository is live on [Github](https://github.com/UoL-SignalProcessingGroup/StoneSoupFLNUTS)!
+- <span style="color:#3366CC">March 2026</span>: the paper ``A Survey for Deep Reinforcement Learning Based Network Intrusion Detection`` has been published on ``Applied AI letters``!
+- <span style="color:#3366CC">August 2025</span>: The paper ``Accounting for the impact of real-world data and costs in autonomous cyber defence`` has won the best paper award at [IEEE CSR 2025](https://www.ieee-csr.org/awards/) :trophy:!
+<!-- <span style="color:#3366CC">May 2025</span>: ``Stone Soup goes NUTS`` paper has been accepted for presentation at IEEE Fusion 2025!-->
+<!-- <span style="color:#3366CC">April 2025</span>: Paper led by PhD student Adam Neal has been accepted to [IEEE CSR 2025](https://www.ieee-csr.org/)! -->
+<!-- Code repository for Fusion 2025 paper has gone live, [NUTS in Stone Soup](https://github.com/UoL-SignalProcessingGroup/StoneSoupNUTS).-->
+
 
 
 ---
